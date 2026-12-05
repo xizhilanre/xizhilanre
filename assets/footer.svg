@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150" fill="none" role="img" aria-label="footer">
+<defs>
+  <linearGradient id="fw3" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FF4D8D" stop-opacity="0.55"/>
+    <stop offset="100%" stop-color="#FF4D8D" stop-opacity="0.06"/>
+  </linearGradient>
+  <linearGradient id="fw2" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FF6B5A" stop-opacity="0.85"/>
+    <stop offset="100%" stop-color="#FF6B5A" stop-opacity="0.18"/>
+  </linearGradient>
+  <linearGradient id="fw1" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FF8A3D" stop-opacity="0.95"/>
+    <stop offset="100%" stop-color="#FFC15E" stop-opacity="0.35"/>
+  </linearGradient>
+  <radialGradient id="fsun" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#FFC15E" stop-opacity="0.9"/>
+    <stop offset="60%" stop-color="#FF8A3D" stop-opacity="0.35"/>
+    <stop offset="100%" stop-color="#FF8A3D" stop-opacity="0"/>
+  </radialGradient>
+  <filter id="fblur"><feGaussianBlur stdDeviation="14"/></filter>
+</defs>
+
+<circle cx="600" cy="150" r="120" fill="url(#fsun)" opacity="0.55"/>
+<path d="M0 106 C 170 74, 300 128, 470 104 S 730 68, 900 102 S 1080 126, 1200 98 L1200 150 L0 150 Z" fill="url(#fw3)"/>
+<path d="M0 118 C 190 92, 320 140, 500 116 S 760 86, 930 114 S 1090 136, 1200 112 L1200 150 L0 150 Z" fill="url(#fw2)"/>
+<path d="M0 132 C 210 112, 350 152, 540 132 S 800 108, 970 130 S 1110 146, 1200 128 L1200 150 L0 150 Z" fill="url(#fw1)"/>
+
+<text x="60" y="42" font-family="'JetBrains Mono','Fira Code','Cascadia Code',Consolas,monospace" font-size="15" font-weight="700" letter-spacing="1.8" fill="#FFF1E0" opacity="0.9">xizhilanre</text>
+<line x1="60" y1="54" x2="176" y2="54" stroke="#FFC15E" stroke-opacity="0.55"/>
+<text x="1140" y="42" text-anchor="end" font-family="'Inter','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="13" letter-spacing="0.8" fill="#C79A8E">2026 · 持续寻找新可能</text>
+</svg>

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" fill="none" role="img" aria-label="前端 to Agent to 售前 to 猎头">
+<defs>
+  <linearGradient id="flow" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#FFC15E"/><stop offset="55%" stop-color="#FF6B5A"/><stop offset="100%" stop-color="#FF4D8D"/>
+  </linearGradient>
+  <linearGradient id="cardbg" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#1E0F1A"/><stop offset="100%" stop-color="#170C14"/>
+  </linearGradient>
+  <linearGradient id="n0" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#FFC15E"/><stop offset="100%" stop-color="#FF8A3D"/></linearGradient><linearGradient id="n1" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#FF8A3D"/><stop offset="100%" stop-color="#FF6B5A"/></linearGradient><linearGradient id="n2" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#FF6B5A"/><stop offset="100%" stop-color="#FF4D8D"/></linearGradient><linearGradient id="n3" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#FF4D8D"/><stop offset="100%" stop-color="#B14A8F"/></linearGradient>
+</defs>
+<rect width="1200" height="320" rx="24" fill="url(#cardbg)"/>
+<rect width="1200" height="320" rx="24" fill="none" stroke="#FF8A3D" stroke-opacity="0.18"/>
+<text x="60" y="58" font-family="'JetBrains Mono','Fira Code','Cascadia Code',Consolas,monospace" font-size="12.5" letter-spacing="2.2" fill="#FFC15E" opacity="0.8">THE ROUTE / 我的路径</text>
+<line x1="60" y1="70" x2="240" y2="70" stroke="#FF8A3D" stroke-opacity="0.4"/>
+<g>
+  <rect x="982" y="58" width="92" height="27" rx="13.5" fill="#FF4D8D" opacity="0.16"/>
+  <rect x="982" y="58" width="92" height="27" rx="13.5" fill="none" stroke="#FF4D8D" stroke-opacity="0.5"/>
+  <text x="1028" y="77" text-anchor="middle" font-family="'Inter','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="12.5" font-weight="600" fill="#FF4D8D">现在这里</text>
+</g>
+<path d="M 170 150 Q 313.0 96 456 150 Q 599.0 96 742 150 Q 885.0 96 1028 150" stroke="url(#flow)" stroke-width="3" stroke-linecap="round" fill="none" stroke-dasharray="10 12" opacity="0.85"><animate attributeName="stroke-dashoffset" from="0" to="-44" dur="1.6s" repeatCount="indefinite"/></path><g>
+  <circle cx="170" cy="150" r="46" fill="#FFC15E" opacity="0.14"/>
+  <circle cx="170" cy="150" r="38" fill="url(#n0)"/>
+  <circle cx="170" cy="150" r="31" fill="#2A1020"/>
+  <text x="170" y="156" text-anchor="middle" font-family="'JetBrains Mono','Fira Code','Cascadia Code',Consolas,monospace" font-size="18" font-weight="700" fill="#FFC15E">01</text>
+  <circle cx="170" cy="150" r="38" fill="none" stroke="#FFC15E" stroke-width="1.6" opacity="0.9">
+    <animate attributeName="r" values="38;43;38" dur="3.4s" begin="-0.0s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.9;0.25;0.9" dur="3.4s" begin="-0.0s" repeatCount="indefinite"/>
+  </circle>
+  <text x="170" y="228" text-anchor="middle" font-family="'Inter','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="25" font-weight="700" fill="#FFF1E0">前端</text>
+  <text x="170" y="254" text-anchor="middle" font-family="'Inter','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="14" fill="#C79A8E">写代码的人</text>
+</g><g>
+  <circle cx="456" cy="150" r="46" fill="#FF8A3D" opacity="0.14"/>
+  <circle cx="456" cy="150" r="38" fill="url(#n1)"/>
+  <circle cx="456" cy="150" r="31" fill="#2A1020"/>
+  <text x="456" y="156" text-anchor="middle" font-family="'JetBrains Mono','Fira Code','Cascadia Code',Consolas,monospace" font-size="18" font-weight="700" fill="#FF8A3D">02</text>
+  <circle cx="456" cy="150" r="38" fill="none" stroke="#FF8A3D" stroke-width="1.6" opacity="0.9">
+    <animate attributeName="r" values="38;43;38" dur="3.8s" begin="-0.5s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.9;0.25;0.9" dur="3.8s" begin="-0.5s" repeatCount="indefinite"/>
+  </circle>
+  <text x="456" y="228" text-anchor="middle" font-family="'Inter','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="25" font-weight="700" fill="#FFF1E0">Agent</text>
+  <text x="456" y="254" text-anchor="middle" font-family="'Inter','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="14" fill="#C79A8E">造工具的人</text>
+</g><g>
+  <circle cx="742" cy="150" r="46" fill="#FF6B5A" opacity="0.14"/>
+  <circle cx="742" cy="150" r="38" fill="url(#n2)"/>
+  <circle cx="742" cy="150" r="31" fill="#2A1020"/>
+  <text x="742" y="156" text-anchor="middle" font-family="'JetBrains Mono','Fira Code','Cascadia Code',Consolas,monospace" font-size="18" font-weight="700" fill="#FF6B5A">03</text>
+  <circle cx="742" cy="150" r="38" fill="none" stroke="#FF6B5A" stroke-width="1.6" opacity="0.9">
+    <animate attributeName="r" values="38;43;38" dur="4.1s" begin="-1.0s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.9;0.25;0.9" dur="4.1s" begin="-1.0s" repeatCount="indefinite"/>
+  </circle>
+  <text x="742" y="228" text-anchor="middle" font-family="'Inter','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="25" font-weight="700" fill="#FFF1E0">售前</text>
+  <text x="742" y="254" text-anchor="middle" font-family="'Inter','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="14" fill="#C79A8E">讲方案的人</text>
+</g><g>
+  <circle cx="1028" cy="150" r="46" fill="#FF4D8D" opacity="0.14"/>
+  <circle cx="1028" cy="150" r="38" fill="url(#n3)"/>
+  <circle cx="1028" cy="150" r="31" fill="#2A1020"/>
+  <text x="1028" y="156" text-anchor="middle" font-family="'JetBrains Mono','Fira Code','Cascadia Code',Consolas,monospace" font-size="18" font-weight="700" fill="#FF4D8D">04</text>
+  <circle cx="1028" cy="150" r="38" fill="none" stroke="#FF4D8D" stroke-width="1.6" opacity="0.9">
+    <animate attributeName="r" values="38;43;38" dur="4.4s" begin="-1.5s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.9;0.25;0.9" dur="4.4s" begin="-1.5s" repeatCount="indefinite"/>
+  </circle>
+  <text x="1028" y="228" text-anchor="middle" font-family="'Inter','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="25" font-weight="700" fill="#FFF1E0">猎头</text>
+  <text x="1028" y="254" text-anchor="middle" font-family="'Inter','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="14" fill="#C79A8E">见人的人</text>
+</g>
+</svg>
